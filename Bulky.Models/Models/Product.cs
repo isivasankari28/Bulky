@@ -22,6 +22,10 @@ namespace BulkyBook.Models.Models
         public string Author { get; set; }
 
         [Required]
+        [Display(Name = "Price for a book")]
+        public double ListPrice { get; set; }
+
+        [Required]
         [Display(Name ="Price for 1-50")]
         public double Price { get; set; }
 
