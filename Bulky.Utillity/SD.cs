@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Bulky.Utillity
+namespace BulkyBook.Utillity
 {
     public static class SD
     {

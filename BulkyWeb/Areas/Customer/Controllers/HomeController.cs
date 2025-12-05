@@ -1,8 +1,8 @@
 using System.Diagnostics;
-using BulkyWeb.Models;
+using BulkyBookWeb.Models;
 using Microsoft.AspNetCore.Mvc;
 
-namespace BulkyWeb.Controllers
+namespace BulkyBookWeb.Areas.Customer.Controllers
 {
     public class HomeController : Controller
     {
